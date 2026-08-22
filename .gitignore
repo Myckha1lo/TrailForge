@@ -1,0 +1,30 @@
+# WordPress core
+/wp-admin/
+/wp-includes/
+
+# WordPress generated/runtime files
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/backups/
+/wp-content/ai1wm-backups/
+
+# Local development
+/.local/
+/.env
+/.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
